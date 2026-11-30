@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "北森考勤助手",
-  "version": "1.5.0",
+  "version": "1.0",
   "minimum_chrome_version": "111",
   "description": "按自定义规则统计北森考勤、加班和调休余额",
   "permissions": ["storage"],
@@ -14,7 +14,7 @@
         "*://www.italent.cn/portal*",
         "*://cloud.italent.cn/*"
       ],
-      "js": ["attendanceRules.js", "panelStyles.js", "panel.js", "contentScript.js"],
+      "js": ["content/attendanceRules.js", "content/panelStyles.js", "content/panel.js", "content/contentScript.js"],
       "all_frames": true,
       "run_at": "document_start"
     },
@@ -23,7 +23,7 @@
         "*://www.italent.cn/portal*",
         "*://cloud.italent.cn/*"
       ],
-      "js": ["injected.js"],
+      "js": ["content/injected.js"],
       "all_frames": true,
       "run_at": "document_start",
       "world": "MAIN"

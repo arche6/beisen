@@ -1,0 +1,9 @@
+# 构建产物
+/bin
+
+# 编辑器
+.cursor
+.vscode
+
+# 本地 Agent 目录
+.agents

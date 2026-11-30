@@ -2,11 +2,18 @@
 
 在北森 iTalent「我的出勤」查看本页加班和打卡情况，定位待核对记录，登记周末加班转调休。
 
+## 目录
+
+- `src/` 是扩展源码。内容脚本在 `src/content/`，图标在 `src/icons/`。
+- `pack.ps1` 是打包脚本。
+- `bin/extension/` 是可加载的扩展目录，`bin/` 下的 zip 是同版本安装包。
+
 ## 安装与更新
 
-1. 在 Chrome 打开 `chrome://extensions/`，或在 Edge 打开 `edge://extensions/`。
-2. 开启「开发者模式」，点击「加载已解压的扩展程序」，选择本项目目录。已加载此目录时，点击扩展卡片上的「重新加载」。
-3. 刷新已打开的北森页面，进入「我的出勤」，然后选择日期查询。
+1. 在项目根目录运行 `.\pack.ps1`。若当前 PowerShell 禁止运行脚本，改用 `powershell -NoProfile -ExecutionPolicy Bypass -File .\pack.ps1`。
+2. 在 Chrome 打开 `chrome://extensions/`，或在 Edge 打开 `edge://extensions/`。
+3. 开启「开发者模式」，点击「加载已解压的扩展程序」，选择 `bin/extension`。已加载此目录时，重新打包后点击扩展卡片上的「重新加载」。
+4. 刷新已打开的北森页面，进入「我的出勤」，然后选择日期查询。
 
 考勤规则和调休设置保存在当前浏览器的扩展实例中。重新加载同一实例可以沿用已保存的设置。
 
